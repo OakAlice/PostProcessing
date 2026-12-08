@@ -3,6 +3,9 @@ In animal accelerometer-based behavioural classification research, the majority 
 
 The following workflow was designed to build predictive models, apply smoothing methods to raw predictions, and assess their ecological utility.
 
+## Publication
+O Wilson, H Yu, D Schoeman, C Clemente. (2026) Refining Accelerometer-based Animal Behaviour Classification Outputs With Sequence-Informed Post-Processing. Ecology & Evolution. https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.74053
+
 ## Data
 The included data was pre-formatted from the original data sourced from online repos into standardised format in alternate github repository: [Temporarily redacted for anonymisation purposes]. The koala data used in the case-study was sourced from a collaborator. Data originally analysed as part of [Between the Trees: Quantifying Koala Ground Movement for Conservation Action](https://www.mdpi.com/2076-2615/15/24/3537).
 
